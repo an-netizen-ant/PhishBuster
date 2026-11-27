@@ -631,3 +631,42 @@ fieldset.form-group legend {
     grid-template-columns: repeat(2, 1fr);
   }
 }
+
+/* ---------- Team Credits (Footer) ---------- */
+.team-credits {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(42, 31, 22, 0.18);
+}
+
+.team-label {
+  font-size: 0.78rem;
+  color: #5c4a38;
+  margin: 2px 0 6px;
+  letter-spacing: 0.03em;
+}
+
+.team-list {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 24px;
+}
+
+.team-list li {
+  font-size: 0.8rem;
+  color: #3b2e22;
+}
+
+.role-tag {
+  background: #e0a526;
+  color: #2a1f16;
+  font-size: 0.68rem;
+  padding: 1px 6px;
+  border-radius: 2px;
+  font-weight: bold;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
