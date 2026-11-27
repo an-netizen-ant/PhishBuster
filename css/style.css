@@ -353,18 +353,23 @@ h2::after {
   text-decoration: none;
 }
 
-/* Level 1: Larger Hero CTA buttons */
-.btn-lg {
-  padding: 12px 24px;
-  font-size: 1rem;
-}
-
 /* Level 3: Compact secondary / utility buttons */
 .btn-sm,
 .toggle,
 .btn-secondary {
   padding: 6px 13px;
   font-size: 0.83rem;
+}
+
+/* Level 1: Larger Hero CTA buttons (placed after .btn-secondary so both hero buttons stay identical) */
+.btn-lg {
+  padding: 12px 24px;
+  font-size: 1rem;
+}
+
+.hero .btn-lg {
+  min-width: 205px;
+  text-align: center;
 }
 
 .btn-secondary,
@@ -636,12 +641,12 @@ fieldset.form-group legend {
 .team-credits {
   margin-top: 14px;
   padding-top: 12px;
-  border-top: 1px solid rgba(42, 31, 22, 0.18);
+  border-top: 1px solid rgba(244, 233, 210, 0.28);
 }
 
 .team-label {
-  font-size: 0.78rem;
-  color: #5c4a38;
+  font-size: 0.8rem;
+  color: #fbe7b2;
   margin: 2px 0 6px;
   letter-spacing: 0.03em;
 }
@@ -656,8 +661,8 @@ fieldset.form-group legend {
 }
 
 .team-list li {
-  font-size: 0.8rem;
-  color: #3b2e22;
+  font-size: 0.84rem;
+  color: #fffaf0;
 }
 
 .role-tag {

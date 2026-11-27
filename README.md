@@ -22,13 +22,13 @@ Scam cases on campus were quietly piling up — fake internship offers in group 
 
 ---
 
-## Group — `{ not scammers }`
+## Group — `Not Scammers`
 
 | Member | Enrollment No. | Role |
 |---|---|---|
-| **Anant Gupta** | `s26cseu1940` | Leader — Planning, Architecture & HTML |
-| **Aatirth Khawas** | `s26cseu1913` | CSS & Responsive Design |
-| **Nihal Raj** | `s26cseu1961` | JavaScript — Checker & Quiz |
-| **Payash Jaiswal** | `s26cseu1958` | JavaScript — Forms, Testing & Docs |
+| **Anant Gupta** | `S26CSEU1940` | Leader — Planning, Architecture & HTML |
+| **Aatirth Khawas** | `S26CSEU1913` | CSS & Responsive Design |
+| **Nihal Raj** | `S26CSEU1961` | JavaScript — Checker & Quiz |
+| **Payash Jaiswal** | `S26CSEU1958` | JavaScript — Forms, Testing & Docs |
 
-**Course:** Web Development (`2026FSWD100`) | **Submitted to:** Dr. Himanshu Sharma
+**Course:** Web Development (`2026FSWD100`) | **Section:** `S28` | **Batch:** `55/56` | **Submitted to:** Mrs. Minakshi Kaushik
