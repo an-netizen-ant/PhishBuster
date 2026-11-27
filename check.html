@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhishBuster | Check &amp; Quiz</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <img src="images/shield-logo.svg" alt="PhishBuster Logo" width="44" height="44">
+        <strong>PhishBuster</strong>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="check.html" class="nav-link active">Check &amp; Quiz</a>
+        <a href="report.html" class="nav-link">Report Scam</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content container">
+    <section class="hero">
+      <p class="eyebrow">Test before you trust</p>
+      <h1>Check a Message &amp; Play "Scam or Legit?"</h1>
+      <p class="hero-text">Scan suspicious forwards for red-flag words and test your instincts on 10 fictional student messages.</p>
+      <div class="badge-row">
+        <span class="badge b-teal">0-29 Low risk</span>
+        <span class="badge b-gold">30-59 Medium risk</span>
+        <span class="badge b-red">60+ High risk</span>
+      </div>
+    </section>
+
+    <section class="section-block two-col">
+
+      <!-- Message Checker Panel -->
+      <article class="panel">
+        <h2>1. Check a Message</h2>
+        <div class="form-group">
+          <label for="message-input">Paste a suspicious message:</label>
+          <textarea id="message-input" class="form-control" rows="5" placeholder="Paste readable email, SMS, or WhatsApp text here..."></textarea>
+          <p id="checker-error" class="error-msg hidden">Please enter a readable message first.</p>
+        </div>
+
+        <div class="btn-row">
+          <button type="button" id="check-btn" class="btn">Check Message</button>
+          <button type="button" id="sample-btn" class="btn btn-secondary btn-sm">Load Sample Scam</button>
+          <button type="button" id="clear-btn" class="btn btn-secondary btn-sm">Clear</button>
+        </div>
+
+        <div id="checker-result" class="result-box hidden">
+          <p><strong>Risk Level:</strong> <span id="risk-level"></span> (<span id="risk-score">0</span> points)</p>
+          <p><strong>Matched Flags:</strong></p>
+          <ul id="matched-flags"></ul>
+        </div>
+      </article>
+
+      <!-- Scam or Legit Quiz Panel -->
+      <article class="panel">
+        <h2>2. "Scam or Legit?" Game</h2>
+
+        <div class="score-bar">
+          <span class="badge b-navy" id="game-progress">Question 1 / 10</span>
+          <span class="badge b-teal" id="game-score">Score: 0</span>
+          <span class="badge b-gold" id="game-streak">Streak: 0</span>
+        </div>
+
+        <div id="game-play-area">
+          <div id="game-message" class="message-box"></div>
+          <div class="btn-row">
+            <button type="button" id="btn-scam" class="btn btn-danger">Scam</button>
+            <button type="button" id="btn-legit" class="btn btn-success">Legit</button>
+          </div>
+
+          <div id="game-feedback" class="result-box hidden">
+            <p><strong id="feedback-status"></strong></p>
+            <p id="feedback-explanation"></p>
+            <button type="button" id="btn-next" class="btn">Next</button>
+          </div>
+        </div>
+
+        <div id="game-summary" class="result-box risk-low hidden">
+          <p><strong id="final-score-text"></strong></p>
+          <button type="button" id="btn-restart" class="btn">Play Again</button>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>PhishBuster</strong> &mdash; Fictional data only | Helpline: <a href="tel:1930">1930</a> | <a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a></p>
+    </div>
+  </footer>
+
+  <script src="js/check.js"></script>
+</body>
+</html>

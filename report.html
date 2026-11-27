@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhishBuster | Official Report &amp; Filing Guide</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <img src="images/shield-logo.svg" alt="PhishBuster Logo" width="44" height="44">
+        <strong>PhishBuster</strong>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="check.html" class="nav-link">Check &amp; Quiz</a>
+        <a href="report.html" class="nav-link active">Report Scam</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content container">
+
+    <section class="hero">
+      <p class="eyebrow">Official Complaint Generator &amp; Filing Guide</p>
+      <h1>Report a Scam</h1>
+      <p class="hero-text">
+        Fill out the incident form below to generate a formal cybercrime complaint letter ready to submit on
+        <strong>cybercrime.gov.in</strong> or present to local cyber police.
+      </p>
+      <div class="badge-row">
+        <span class="badge b-red">Call 1930 immediately if money was lost</span>
+        <span class="badge b-navy">cybercrime.gov.in</span>
+        <span class="badge b-teal">Student copy-ready draft</span>
+      </div>
+    </section>
+
+    <section class="section-block two-col">
+
+      <!-- Left Column: Official Report Form -->
+      <article class="panel">
+        <h2>1. Incident Report Form</h2>
+        <form id="report-form" novalidate>
+
+          <!-- Optional Complainant Name -->
+          <div class="form-group">
+            <label for="report-name">Your Full Name (Optional)</label>
+            <input type="text" id="report-name" class="form-control" placeholder="e.g. Aarav Sharma">
+            <p id="err-name" class="error-msg"></p>
+          </div>
+
+          <!-- Optional Date of Incident -->
+          <div class="form-group">
+            <label for="report-date">Date of Incident (Optional)</label>
+            <input type="date" id="report-date" class="form-control">
+          </div>
+
+          <!-- Category Dropdown -->
+          <div class="form-group">
+            <label for="report-category">Scam Category *</label>
+            <select id="report-category" class="form-control">
+              <option value="">-- Select Category --</option>
+              <option value="Fake Internship / Paid Course">Fake Internship / Paid Course</option>
+              <option value="Fake Event / University Notice">Fake Event / University Notice</option>
+              <option value="Fake Promotion / Giveaway">Fake Promotion / Giveaway</option>
+              <option value="Fake Scholarship Message">Fake Scholarship Message</option>
+              <option value="UPI Trick / QR Fraud">UPI Trick / QR Fraud</option>
+              <option value="Fake Hostel / Fee Link">Fake Hostel / Fee Link</option>
+            </select>
+            <p id="err-category" class="error-msg"></p>
+          </div>
+
+          <!-- Contact Method Radio Buttons -->
+          <fieldset class="form-group">
+            <legend>Contact Method *</legend>
+            <div class="radio-group">
+              <label><input type="radio" id="c-whatsapp" name="contactMethod" value="WhatsApp"> WhatsApp</label>
+              <label><input type="radio" id="c-email" name="contactMethod" value="Email"> Email</label>
+              <label><input type="radio" id="c-sms" name="contactMethod" value="SMS"> SMS</label>
+              <label><input type="radio" id="c-call" name="contactMethod" value="Phone Call"> Phone Call</label>
+            </div>
+            <p id="err-contact" class="error-msg"></p>
+          </fieldset>
+
+          <!-- Description (min 20 chars) -->
+          <div class="form-group">
+            <label for="report-description">Incident Description (min 20 characters) *</label>
+            <textarea id="report-description" class="form-control" rows="4" placeholder="Describe clearly what happened, what was promised, and how payment or data was requested..."></textarea>
+            <p id="err-description" class="error-msg"></p>
+          </div>
+
+          <!-- Optional Sender -->
+          <div class="form-group">
+            <label for="report-sender">Suspected Sender ID / Phone / UPI ID (Optional)</label>
+            <input type="text" id="report-sender" class="form-control" placeholder="e.g. fake-hr@example.com or +91-90000-00000">
+            <p id="err-sender" class="error-msg"></p>
+          </div>
+
+          <!-- Money Lost Radio Buttons -->
+          <fieldset class="form-group">
+            <legend>Did you lose money? *</legend>
+            <div class="radio-group">
+              <label><input type="radio" id="lost-yes" name="moneyLost" value="Yes"> Yes</label>
+              <label><input type="radio" id="lost-no" name="moneyLost" value="No"> No</label>
+            </div>
+            <p id="err-money-lost" class="error-msg"></p>
+          </fieldset>
+
+          <!-- Amount & UTR Group (Shown only if Yes) -->
+          <div id="amount-group" class="hidden">
+            <div class="form-group">
+              <label for="report-amount">Amount Lost (INR) *</label>
+              <input type="number" id="report-amount" class="form-control" min="1" placeholder="Enter amount in rupees, e.g. 1500">
+              <p id="err-amount" class="error-msg"></p>
+            </div>
+            <div class="form-group">
+              <label for="report-utr">UPI Reference / UTR Number (Optional)</label>
+              <input type="text" id="report-utr" class="form-control" placeholder="e.g. 432109876543 (no spaces)">
+              <p id="err-utr" class="error-msg"></p>
+            </div>
+          </div>
+
+          <div class="btn-row">
+            <button type="submit" class="btn">Generate Official Report</button>
+            <button type="reset" id="reset-btn" class="btn btn-secondary">Reset</button>
+          </div>
+        </form>
+
+        <!-- Success Output & Official Complaint Draft -->
+        <div id="report-success" class="result-box risk-low hidden">
+          <h3>Official Complaint Ready!</h3>
+          <p id="success-summary"></p>
+
+          <label for="complaint-text">Copy &amp; Paste into cybercrime.gov.in:</label>
+          <textarea id="complaint-text" class="complaint-draft" readonly></textarea>
+
+          <div class="btn-row">
+            <button type="button" id="copy-btn" class="btn btn-secondary">Copy Complaint to Clipboard</button>
+          </div>
+
+          <p class="submit-links">
+            <strong>Submit Here:</strong>
+            <a href="https://cybercrime.gov.in" target="_blank">https://cybercrime.gov.in</a> |
+            <strong>Emergency Helpline:</strong> <a href="tel:1930">1930</a>
+          </p>
+        </div>
+      </article>
+
+      <!-- Right Column: Step-by-Step Case Filing Guide & Checklist -->
+      <article class="panel">
+        <h2>2. Step-by-Step Case Filing Guide</h2>
+        <p class="lead">Follow these official steps in order if you were scammed or targeted:</p>
+
+        <ol class="step-list">
+          <li>
+            <strong>Step 1 &mdash; Call 1930 Immediately (Golden Hour):</strong>
+            If money left your bank or UPI account, dial <a href="tel:1930">1930</a> right away. Rapid reporting allows the National Cyber Crime portal to freeze fraudulent beneficiary accounts before cash withdrawal.
+          </li>
+          <li>
+            <strong>Step 2 &mdash; Preserve All Digital Evidence:</strong>
+            Take clear screenshots of the chat, email header, phone number, fake portal URL, QR code, and your UPI Transaction ID / UTR. Do not delete the original messages or emails.
+          </li>
+          <li>
+            <strong>Step 3 &mdash; File on cybercrime.gov.in:</strong>
+            Go to <a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a>, click <em>Report Other Cyber Crime</em> (or <em>Financial Fraud</em>), log in with your phone OTP, paste the official complaint text generated on the left, and upload your screenshots.
+          </li>
+          <li>
+            <strong>Step 4 &mdash; Save the Acknowledgement ID:</strong>
+            Download your formal complaint PDF. Keep the Acknowledgement Number handy to provide to your bank's branch or fraud monitoring cell for dispute resolution.
+          </li>
+          <li>
+            <strong>Step 5 &mdash; Alert Campus Placement / Dean's Office:</strong>
+            If scammers used university branding, fake fee links, or bogus campus placements, notify the administration to safeguard fellow students.
+          </li>
+        </ol>
+
+        <h2>"Before You Pay" Checklist</h2>
+        <ul class="flags">
+          <li>Never enter your UPI PIN or scan a QR code to <em>receive</em> money.</li>
+          <li>Never pay registration or training fees for an internship or prize.</li>
+          <li>Always verify university announcements on the official campus portal.</li>
+          <li>Never share OTPs, passwords, or Aadhaar numbers on WhatsApp or phone.</li>
+        </ul>
+      </article>
+
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>PhishBuster</strong> &mdash; Fictional data only | Helpline: <a href="tel:1930">1930</a> | <a href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a></p>
+    </div>
+  </footer>
+
+  <script src="js/report.js"></script>
+</body>
+</html>

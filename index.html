@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PhishBuster | Home</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/home.js" defer></script>
+</head>
+
+<body>
+
+  <!-- Sticky Navigation Header -->
+  <header class="site-header">
+    <div class="container nav-bar">
+      <a href="index.html" class="brand">
+        <img src="images/shield-logo.svg" alt="PhishBuster Logo" width="44" height="44">
+        <strong>PhishBuster</strong>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="check.html" class="nav-link">Check &amp; Quiz</a>
+        <a href="report.html" class="nav-link">Report Scam</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content container">
+
+    <!-- Hero Banner -->
+    <section class="hero">
+      <p class="eyebrow">Savdhan rahe, Satark rahe</p>
+      <h1>PhishBuster</h1>
+      <p class="hero-text">
+        A student portal to learn about, check, and report common college scams.
+      </p>
+
+      <div class="badge-row">
+        <span class="badge b-gold">Made for Bennett students</span>
+        <span class="badge b-teal">100% fictional data</span>
+        <span class="badge b-red">6 scam types</span>
+      </div>
+
+      <div class="btn-row">
+        <a href="check.html" class="btn btn-lg">Check a Message</a>
+        <a href="report.html" class="btn btn-lg btn-secondary">Report a Scam</a>
+      </div>
+
+      <!-- Interactive Pixel Mosaic (click to reshuffle colors) -->
+      <div id="mosaic-box" class="mosaic" title="Click to reshuffle mosaic pattern"></div>
+
+      <div class="stat-row">
+        <div class="stat"><strong>6</strong>scam types</div>
+        <div class="stat"><strong>10</strong>practice messages</div>
+        <div class="stat"><strong>1930</strong>cyber helpline</div>
+      </div>
+    </section>
+
+    <!-- Did you know tip box -->
+    <section class="section-block">
+      <div class="tip-box">
+        <p><strong>Did you know?</strong> <span id="tip-text"></span></p>
+        <button type="button" class="btn btn-sm" id="tip-btn">Next tip</button>
+      </div>
+    </section>
+
+    <!-- 6 Scam Category Cards -->
+    <section class="section-block">
+      <h2>6 Common College Scams</h2>
+
+      <div class="chip-row">
+        <button type="button" class="chip active" id="chip-all">All</button>
+        <button type="button" class="chip" id="chip-high">High risk</button>
+        <button type="button" class="chip" id="chip-medium">Medium risk</button>
+      </div>
+      <p class="count-text" id="count-text">Showing 6 of 6 scams</p>
+
+      <div class="card-grid">
+
+        <article class="card risk-high" id="card-1">
+          <div class="card-top">
+            <span class="badge b-navy">Career scam</span>
+            <span class="badge b-red">High risk</span>
+          </div>
+          <h3>Fake Internship / Paid Course</h3>
+          <p class="lead">Promises a guaranteed internship or certificate if you pay first.</p>
+          <ul class="flags">
+            <li>Asks for registration fee</li>
+            <li>"Guaranteed" offer letter</li>
+            <li>Urgent limited seats</li>
+          </ul>
+          <p class="safe"><strong>Safe action:</strong> Check with the Placement Cell before paying anything.</p>
+          <button type="button" class="toggle" id="toggle-1">See example</button>
+          <p class="example" id="example-1">"Pay Rs. 1,499 today to unlock your offer letter."</p>
+        </article>
+
+        <article class="card risk-high" id="card-2">
+          <div class="card-top">
+            <span class="badge b-navy">Notice scam</span>
+            <span class="badge b-red">High risk</span>
+          </div>
+          <h3>Fake Event / University Notice</h3>
+          <p class="lead">Pretends to be the Dean or Registrar with an urgent exam or fest fee.</p>
+          <ul class="flags">
+            <li>Personal Gmail address</li>
+            <li>1-hour payment deadline</li>
+            <li>Surprise exam or hall-ticket fee</li>
+          </ul>
+          <p class="safe"><strong>Safe action:</strong> Verify on the official campus LMS portal.</p>
+          <button type="button" class="toggle" id="toggle-2">See example</button>
+          <p class="example" id="example-2">"Pay Rs. 850 late exam fee within 1 hour."</p>
+        </article>
+
+        <article class="card risk-medium" id="card-3">
+          <div class="card-top">
+            <span class="badge b-navy">Giveaway scam</span>
+            <span class="badge b-gold">Medium risk</span>
+          </div>
+          <h3>Fake Promotions &amp; Giveaways</h3>
+          <p class="lead">Says you won a free laptop or tablet, then asks for a delivery charge.</p>
+          <ul class="flags">
+            <li>Free prize announcement</li>
+            <li>Shortened bit.ly or tinyurl link</li>
+            <li>Small shipping or courier fee</li>
+          </ul>
+          <p class="safe"><strong>Safe action:</strong> Ignore and delete the message.</p>
+          <button type="button" class="toggle" id="toggle-3">See example</button>
+          <p class="example" id="example-3">"You won a free tablet! Pay Rs. 199 shipping."</p>
+        </article>
+
+        <article class="card risk-high" id="card-4">
+          <div class="card-top">
+            <span class="badge b-navy">Scholarship scam</span>
+            <span class="badge b-red">High risk</span>
+          </div>
+          <h3>Fake Scholarship Messages</h3>
+          <p class="lead">Offers a fake merit grant and asks for your OTP or bank details.</p>
+          <ul class="flags">
+            <li>Asks for OTP</li>
+            <li>Requests bank details</li>
+            <li>Upfront processing fee</li>
+          </ul>
+          <p class="safe"><strong>Safe action:</strong> Use the official scholarship portal only.</p>
+          <button type="button" class="toggle" id="toggle-4">See example</button>
+          <p class="example" id="example-4">"Rs. 25,000 scholarship ready! Share OTP to claim."</p>
+        </article>
+
+        <article class="card risk-high" id="card-5">
+          <div class="card-top">
+            <span class="badge b-navy">UPI trick</span>
+            <span class="badge b-red">High risk</span>
+          </div>
+          <h3>UPI Collect &amp; QR Tricks</h3>
+          <p class="lead">Tricks you into scanning a QR or entering your UPI PIN to "receive" money.</p>
+          <ul class="flags">
+            <li>Asks for UPI PIN</li>
+            <li>QR code to "receive" money</li>
+            <li>Fake refund or buyer pressure</li>
+          </ul>
+          <p class="safe"><strong>Safe action:</strong> Decline it. Your PIN is only for sending money.</p>
+          <button type="button" class="toggle" id="toggle-5">See example</button>
+          <p class="example" id="example-5">"Enter your UPI PIN to receive Rs. 2,000 refund."</p>
+        </article>
+
+        <article class="card risk-medium" id="card-6">
+          <div class="card-top">
+            <span class="badge b-navy">Phishing link</span>
+            <span class="badge b-gold">Medium risk</span>
+          </div>
+          <h3>Fake Hostel / Fee Portals</h3>
+          <p class="lead">A lookalike website that steals your campus password or hostel fee.</p>
+          <ul class="flags">
+            <li>Lookalike domain name</li>
+            <li>Re-login credentials request</li>
+            <li>Urgent penalty warning</li>
+          </ul>
+          <p class="safe"><strong>Safe action:</strong> Type the official campus URL yourself.</p>
+          <button type="button" class="toggle" id="toggle-6">See example</button>
+          <p class="example" id="example-6">"Re-login at bennett-fees-verify.in immediately."</p>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <p><strong>PhishBuster</strong> &mdash; Fictional data only | Helpline: <a href="tel:1930">1930</a> | <a
+          href="https://cybercrime.gov.in" target="_blank">cybercrime.gov.in</a></p>
+    </div>
+  </footer>
+
+</body>
+
+</html>

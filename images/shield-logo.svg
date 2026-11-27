@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="ScamShield Bennett Logo">
+  <rect x="2" y="2" width="60" height="60" rx="10" fill="#23395b" stroke="#2a1f16" stroke-width="3" />
+  <path d="M32 11 L49 18 V33 C49 43 41 50 32 54 C23 50 15 43 15 33 V18 Z" fill="#c8402a" stroke="#fffaf0" stroke-width="2.5" />
+  <path d="M25 33 L30 38 L40 26" fill="none" stroke="#e0a526" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
